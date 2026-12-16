@@ -1,11 +1,11 @@
 # bloub
 
-**Live:** [bloub.simiyonvinscentsamuel.tech](https://bloub.simiyonvinscentsamuel.tech) · **Card templates:** [bloub.simiyonvinscentsamuel.tech/templates](https://bloub.simiyonvinscentsamuel.tech/templates/)
+**Live:** [bloub.simiyon.dev](https://bloub.simiyon.dev) · **Card templates:** [bloub.simiyon.dev/templates](https://bloub.simiyon.dev/templates/)
 
 > **This version** is maintained by [Simiyon Vinscent Samuel](https://github.com/blackscythe123) and adds:
 > expressive faces (mouths, happy / star / sleepy eyes, a wink) with 6 new expressions and 4 new
 > animations (typing, cheer, sing, doze), template montages, and a `studio/` of generators that
-> bake the engine into animated GitHub README cards ([live templates](https://bloub.simiyonvinscentsamuel.tech/templates/),
+> bake the engine into animated GitHub README cards ([live templates](https://bloub.simiyon.dev/templates/),
 > [AGENTS.md](AGENTS.md) for the full guide). Built on [jeremy-prt/bloub](https://github.com/jeremy-prt/bloub)
 > by Jérémy Perret (MIT).
 >
